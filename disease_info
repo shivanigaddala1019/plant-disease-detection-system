@@ -1,0 +1,63 @@
+
+disease_info = {
+
+    "Tomato_Bacterial_spot": {
+        "cause": "Caused by Xanthomonas bacteria in warm, wet conditions.",
+        "solution": "Apply copper-based bactericides and remove infected leaves.",
+        "maintenance": "Avoid overhead watering and ensure proper spacing."
+    },
+
+    "Tomato_Early_blight": {
+        "cause": "Caused by fungus Alternaria solani.",
+        "solution": "Use fungicides and remove infected leaves.",
+        "maintenance": "Keep leaves dry and maintain proper airflow."
+    },
+
+    "Tomato_Late_blight": {
+        "cause": "Caused by fungus Phytophthora infestans in humid conditions.",
+        "solution": "Apply fungicides and destroy infected plants.",
+        "maintenance": "Avoid overwatering and ensure good drainage."
+    },
+
+    "Tomato_Leaf_Mold": {
+        "cause": "Caused by fungus Passalora fulva in high humidity.",
+        "solution": "Use fungicides and improve ventilation.",
+        "maintenance": "Reduce humidity and avoid overcrowding plants."
+    },
+
+    "Tomato_Septoria_leaf_spot": {
+        "cause": "Caused by fungus Septoria lycopersici.",
+        "solution": "Remove infected leaves and apply fungicides.",
+        "maintenance": "Avoid water splashing and rotate crops."
+    },
+
+    "Tomato_Spider_mites": {
+        "cause": "Caused by spider mite infestation in dry conditions.",
+        "solution": "Use insecticidal soap or neem oil.",
+        "maintenance": "Maintain humidity and regularly inspect leaves."
+    },
+
+    "Tomato_Target_Spot": {
+        "cause": "Caused by fungus Corynespora cassiicola.",
+        "solution": "Apply fungicides and remove infected parts.",
+        "maintenance": "Ensure good airflow and avoid leaf wetness."
+    },
+
+    "Tomato_Yellow_Leaf_Curl_Virus": {
+        "cause": "Caused by virus transmitted by whiteflies.",
+        "solution": "Control whiteflies using insecticides.",
+        "maintenance": "Use resistant varieties and remove infected plants."
+    },
+
+    "Tomato_Mosaic_virus": {
+        "cause": "Caused by viral infection spread by contact.",
+        "solution": "Remove infected plants immediately.",
+        "maintenance": "Disinfect tools and avoid handling plants when wet."
+    },
+
+    "Tomato_healthy": {
+        "cause": "No disease detected.",
+        "solution": "No treatment required.",
+        "maintenance": "Maintain proper watering, sunlight, and nutrition."
+    }
+}

@@ -1,0 +1,22 @@
+body {
+    font-family: Arial;
+    background: #f0fff4;
+    text-align: center;
+}
+
+.container {
+    margin-top: 50px;
+}
+
+button {
+    padding: 10px 20px;
+    background: green;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+img {
+    margin-top: 10px;
+    border-radius: 10px;
+}
